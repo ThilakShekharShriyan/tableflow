@@ -1,0 +1,20 @@
+[project]
+name = "tableflow"
+version = "0.1.0"
+description = "Two-sided restaurant floor agent for ASI:One (guest concierge + staff console + floor watch)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "uagents",
+  "openai",
+  "requests",
+  "python-dotenv",
+  "qrcode[pil]",
+  "stripe>=17.1.0",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

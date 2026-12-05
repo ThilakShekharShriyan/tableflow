@@ -1,0 +1,44 @@
+# secrets and local configuration (.env.example is committed)
+.env
+.env.*
+!.env.example
+private_keys.json
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# runtime data: the SQLite database and uAgents storage files
+tableflow.db*
+*.db
+*.db-shm
+*.db-wal
+*_data.json
+
+# generated QR cards (they carry live join codes; re-create with scripts/make_qr.py)
+qr/
+
+# internal material, not for the public repo
+screenshots/
+research/
+
+# OS, editor and tool files
+.DS_Store
+.idea/
+.vscode/
+.claude/
+graphify-out/
+*.log
+
+# demo backups and video build output
+backups/
+video/node_modules/
+video/out/
+
+# editor settings and raw window captures (may show the account sidebar)
+.cursor/
+video/capture/
