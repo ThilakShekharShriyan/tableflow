@@ -63,7 +63,7 @@ The history behind these cards in the demo is simulated (`scripts/simulate_night
 | Busy nights a week | 4 | assumption |
 | Guests per party, spend per guest | 2.5, $25 | assumption |
 
-In 3 hours a table turns 180 ÷ 53 = 3.40 times; at 49 minutes it turns 3.67 times. Across 12 tables that is about 3.3 more parties on a busy night, or about $208 in sales. Over 4 nights a week and 50 weeks, that is about **$41,000 a year in added sales**, against **$1,188 a year** for TableFlow. If only 1 minute were saved, the same model gives about $10,000 a year, still about 8 times the price.
+In 3 hours a table turns 180 ÷ 53 = 3.40 times; at 49 minutes it turns 3.67 times. Across 12 tables that is about 3.3 more parties on a busy night, or about $208 in sales. Over 4 nights a week and 50 weeks, that is about **$41,600 a year in added sales**, against **$1,188 a year** for TableFlow. If only 1 minute were saved, the same model gives about $9,800 a year, still about 8 times the price.
 
 The model leaves out things that also have value but are harder to price: walk-ins who leave instead of waiting (in a Toast survey, 72% of US adults will wait no more than 30 minutes), requests answered faster, sold-out dishes refused before the kitchen starts them, and allergen answers that never guess.
 

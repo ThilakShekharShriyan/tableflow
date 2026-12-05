@@ -42,3 +42,7 @@ video/out/
 # editor settings and raw window captures (may show the account sidebar)
 .cursor/
 video/capture/
+
+# owner-only submission checklist and the video build project
+SUBMISSION.md
+video/
